@@ -73,7 +73,6 @@ class TestModbus(unittest.TestCase):
     def test_registro_inexistente(self):
         self.assertEqual(buscar_registro("0x99"), (None, None))
 
-
     @patch("builtins.print")
     @patch("builtins.input", side_effect=["0x99", "0x98", "0x97"])
     def test_limite_tres_intentos(self, entrada, salida):
