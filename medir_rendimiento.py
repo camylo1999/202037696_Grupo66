@@ -43,7 +43,9 @@ def medir_cpu_por_lotes(funcion):
         if medir_lote_cpu(funcion, repeticiones) >= 2 * minimo_ns:
             break
         repeticiones *= 2
-    duraciones = [medir_lote_cpu(funcion, repeticiones) for _ in range(5)]
+    duraciones = [
+        medir_lote_cpu(funcion, repeticiones) for _ in range(5)
+    ]
     mediana = statistics.median(duraciones) / repeticiones / 1000
     suficiente = min(duraciones) >= minimo_ns
     return mediana, repeticiones, suficiente
