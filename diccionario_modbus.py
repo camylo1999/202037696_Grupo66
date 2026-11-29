@@ -16,7 +16,13 @@ mapa_nombres = {
 def normalizar_texto(texto):
     """Normalizar espacios, mayúsculas y vocales con tilde."""
     limpio = " ".join(texto.strip().lower().split())
-    reemplazos = (("á", "a"), ("é", "e"), ("í", "i"), ("ó", "o"), ("ú", "u"))
+    reemplazos = (
+        ("á", "a"),
+        ("é", "e"),
+        ("í", "i"),
+        ("ó", "o"),
+        ("ú", "u"),
+    )
     for con_tilde, sin_tilde in reemplazos:
         limpio = limpio.replace(con_tilde, sin_tilde)
     return limpio
