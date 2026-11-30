@@ -73,3 +73,7 @@ Se separan sentencias y se añaden espacios alrededor del operador. Se emplea un
 ## Criterios de revisión
 
 Cuatro espacios de indentación, nombres `snake_case` para funciones y variables, constantes en mayúsculas, máximo 79 caracteres por línea en los archivos ejecutables, importaciones ordenadas y funciones documentadas. Ejecutar las pruebas en el entorno de entrega y registrar su resultado real.
+
+## Registro de Auditoría PEP 8 (Revisión de Estilo)
+- **Auditor PEP 8 asignado:** John Prieto
+- **Estado de revisión del archivo:** En revisión iterativa módulo por módulo conforme a la guía de Tarea 5 indentación de 4 espacios, nombres `snake_case`, constantes en mayúsculas, máximo 79 caracteres por línea en archivos ejecutables, importaciones ordenadas y *docstrings*.
