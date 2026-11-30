@@ -14,10 +14,20 @@ def evaluar_nivel(nivel):
 
 def simular_bombeo(nivel, max_muestras):
     """Simular hasta el límite de muestras o la detección de una falla."""
-    if type(nivel) is not int or not 0 <= nivel <= 100:
+    if (
+        isinstance(nivel, bool)
+        or not isinstance(nivel, int)
+        or not 0 <= nivel <= 100
+    ):
         raise ValueError("El nivel debe ser un entero entre 0 y 100.")
-    if type(max_muestras) is not int or max_muestras < 1:
-        raise ValueError("El número de muestras debe ser un entero positivo.")
+    if (
+        isinstance(max_muestras, bool)
+        or not isinstance(max_muestras, int)
+        or max_muestras < 1
+    ):
+        raise ValueError(
+            "El número de muestras debe ser un entero positivo."
+        )
     monitoreo = True
     contador = 0
     registros = []
