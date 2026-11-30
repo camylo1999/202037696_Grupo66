@@ -6,7 +6,7 @@ UMBRAL_PRESION_BAR = 5.0
 
 def presion_original(historial, lectura_actual):
     """Copiar el historial y devolver la nueva lista y su alerta."""
-    copia_memoria = historial.copy()
+    copia_memoria = list(historial)
     copia_memoria.append(lectura_actual)
     if lectura_actual > UMBRAL_PRESION_BAR:
         alerta = "Presion alta"
