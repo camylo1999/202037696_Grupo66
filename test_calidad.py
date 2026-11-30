@@ -68,7 +68,9 @@ class TestModbus(unittest.TestCase):
                 )
 
     def test_nombre_normalizado(self):
-        self.assertEqual(buscar_registro("  CAUDAL  INSTANTÁNEO ")[0], "0x01")
+        self.assertEqual(
+            buscar_registro("  CAUDAL  INSTANTÁNEO ")[0], "0x01"
+        )
 
     def test_registro_inexistente(self):
         self.assertEqual(buscar_registro("0x99"), (None, None))
