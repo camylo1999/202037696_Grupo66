@@ -3,7 +3,9 @@
 import math
 
 from control_bombeo import consultar_bombeo
+from control_presion_gas import ejecutar_simulacion_gas
 from diccionario_modbus import consultar_modbus
+from diccionario_sdm630 import consultar_mapa_sdm630
 from medir_rendimiento import comparar_rendimiento
 from monitoreo_presion import (
     HISTORIAL_INICIAL,
@@ -20,6 +22,8 @@ def main():
         print("2. Consultar registro Modbus")
         print("3. Registrar presión (bar)")
         print("4. Comparar rendimiento")
+        print("5. Simular control de presión de gas")
+        print("6. Consultar registro SDM630")
         print("0. Salir")
         opcion = input("Seleccione una opción: ").strip()
         if opcion == "1":
@@ -41,6 +45,10 @@ def main():
             print(f"Registros acumulados: {len(historial)}")
         elif opcion == "4":
             comparar_rendimiento()
+        elif opcion == "5":
+            ejecutar_simulacion_gas()
+        elif opcion == "6":
+            consultar_mapa_sdm630()
         elif opcion == "0":
             break
         else:
